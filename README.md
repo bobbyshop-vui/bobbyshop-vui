@@ -1,4 +1,4 @@
-# 👋 Hello! Xin chào! Tôi là bobbydeveloper2014 và bobbyshop-vui tên là Lê Đình Quốc Hưng
+# 👋 Hello! I am bobbyshop-vui and bobbydeveloper201411
 # 🔗 Liên kết
 - 🎥 [Kênh YouTube: Hưng MC](https://www.youtube.com/@hungmc4636)
 - 🎵 [TikTok: @bobbydeveloper](https://tiktok.com/@bobbydeveloper)
@@ -12,6 +12,7 @@
 - Web: HTML, CSS, JavaScript, bybywebscript(commingsoon)
 - App: Python, JavaScript, bybylang (https://github.com/bobbyshop-vui/bybylang)
 - Low-level: C, đang học Assembly, bybylang (https://github.com/bobbyshop-vui/bybylang) 
+- AI enginer, GPU enginer
 
 ## 🚀 Projects | Dự án nổi bật
 - Personal learning website | Website học tập cá nhân
