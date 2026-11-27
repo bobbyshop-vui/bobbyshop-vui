@@ -22,13 +22,5 @@
 > Code is a game, every line is a discovery!  
 > Lập trình như một trò chơi, mỗi dòng là một khám phá!
 
-## 📫 Contact | Liên hệ
-- Email: akirasumeragi699@gmail.com
-- 🎥 [Kênh YouTube: Hưng MC](https://www.youtube.com/@hungmc4636)
-- 🎵 [TikTok: @bobbydeveloper](https://tiktok.com/@bobbydeveloper)
-- Zalo: 0862562514
-- Minecraft: bobbydeveloper hoặc bobby_developer
----
-
 **Thanks for visiting my hub!  
 Cảm ơn bạn đã ghé thăm! Nếu bạn cũng đam mê lập trình, hãy kết nối với mình!**
