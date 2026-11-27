@@ -1,7 +1,5 @@
-# 👋 Hello! I am bobbyshop-vui and bobbydeveloper201411
-# 🔗 Liên kết
-- 🎥 [Kênh YouTube: Hưng MC](https://www.youtube.com/@hungmc4636)
-- 🎵 [TikTok: @bobbydeveloper](https://tiktok.com/@bobbydeveloper)
+# 👋 Hello! I am bobbyshop-vui and bobbydeveloper2014
+
 ## 🧑‍💻 About Me | Giới thiệu
 - 🧒 I'm 12 years old. Tôi 12 tuổi.
 - 💻 Passionate about coding apps, websites, and low-level stuff! Đam mê lập trình ứng dụng, web, cả lập trình cấp thấp!
