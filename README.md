@@ -7,7 +7,7 @@
 
 ## 🛠️ Skills | Kỹ năng
 - Python, JavaScript, C,bybylang (https://github.com/bobbyshop-vui/bybylang)
-- Web: HTML, CSS, JavaScript, bybywebscript(commingsoon)
+- Web: HTML, CSS, JavaScript, bybywebscript (Comming soon)
 - App: Python, JavaScript, bybylang (https://github.com/bobbyshop-vui/bybylang)
 - Low-level: C, đang học Assembly, bybylang (https://github.com/bobbyshop-vui/bybylang) 
 - AI enginer, GPU enginer
