@@ -15,7 +15,8 @@
 ## 🚀 Projects | Dự án nổi bật
 - Personal learning website | Website học tập cá nhân
 - **BybyLang**(https://github.com/bobbyshop-vui/bybylang): My own programming language! | Ngôn ngữ lập trình tự phát triển!
-
+- **Nimformers-framework**(https://github.com/bobbyshop-vui/nimformers-framework): My nim/bybylang/python library for AI!
+- **Formers.n**(https://github.com/bobbyshop-vui/formers.n): My inference like llama.cpp or vllm but that doesn't support a lot of AI architure and that for research!
 ## 🎯 Slogan
 > Code is a game, every line is a discovery!  
 > Lập trình như một trò chơi, mỗi dòng là một khám phá!
