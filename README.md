@@ -23,7 +23,7 @@
 
 ## Hugging face account
 
-> (https://huggingface.co/bobbydeveloper2014)[My account]
+> https://huggingface.co/bobbydeveloper2014
 
 **Thanks for visiting my hub!  
 Cảm ơn bạn đã ghé thăm! Nếu bạn cũng đam mê lập trình, hãy kết nối với mình!**
